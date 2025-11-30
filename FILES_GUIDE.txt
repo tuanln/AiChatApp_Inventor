@@ -1,0 +1,280 @@
+================================================================================
+                    AI CHATBOT APP - HƯỚNG DẪN TỆPS
+================================================================================
+
+Bạn có tổng cộng 9 tệp hướng dẫn (đây là tệp thứ 9).
+
+Dưới đây là cách sử dụng từng tệp:
+
+================================================================================
+1. START_HERE.md (BẠN ĐANG ĐỌC NGAY KHÔNG?)
+================================================================================
+- Tệp này giải thích về tất cả các files khác
+- Chứa quick checklist để bắt đầu
+- Chứa tips & tricks
+- Đọc trước hết!
+
+Lúc nào đọc: NGAY BÂY GIỜ
+
+================================================================================
+2. 01_SETUP_PROJECT.md
+================================================================================
+- Cài đặt MIT App Inventor 2
+- Tạo project mới
+- Lấy API Key Gemini
+- Tạo 4 screens cơ bản
+- Cấu trúc dự án
+
+Thời gian: 15-20 phút
+Lúc nào đọc: TRƯỚC TIÊN (sau START_HERE.md)
+Dùng khi nào: Setup project lần đầu
+
+================================================================================
+3. 02_UI_DESIGN_DETAILED.md
+================================================================================
+- Chi tiết từng screen
+- Properties của mỗi component
+- Colors, fonts, sizes
+- Layout recommendations
+
+Thời gian: 30-45 phút
+Lúc nào đọc: SAU khi hoàn thành 01
+Dùng khi nào: Thiết kế giao diện
+
+================================================================================
+4. 03_GEMINI_API_LOGIC.md
+================================================================================
+- Global variables cần tạo
+- Logic gửi tin nhắn
+- Kết nối Gemini API
+- Xử lý phản hồi
+- Lưu/load dữ liệu TinyDB
+- Chi tiết logic từng component
+
+Thời gian: 45+ phút
+Lúc nào đọc: SAU khi hoàn thành UI (02)
+Dùng khi nào: Viết blocks logic
+
+================================================================================
+5. 04_QUICK_START_GUIDE.md
+================================================================================
+- 5 bước nhanh
+- Copy-paste code blocks chính
+- Troubleshooting
+- FAQ
+
+Thời gian: 10 phút reference
+Lúc nào đọc: Khi cần quick reference
+Dùng khi nào: Cần giải pháp nhanh cho vấn đề
+
+================================================================================
+6. 05_COMPLETE_BLOCKS_REFERENCE.md
+================================================================================
+- Tất cả global variables (chi tiết)
+- Tất cả procedures (đầy đủ)
+- Tất cả event handlers (mọi screen)
+- Advanced features
+- Debugging helpers
+
+Thời gian: 20 phút reference
+Lúc nào đọc: Khi viết code
+Dùng khi nào: Cần xem toàn bộ code blocks
+
+================================================================================
+7. 06_TEST_PLAN.md
+================================================================================
+- Cách test trên device
+- 40+ test cases chi tiết
+- Edge cases
+- Bug report template
+- Performance checklist
+- Test summary
+
+Thời gian: 1-2 giờ (actual testing)
+Lúc nào đọc: SAU khi viết code
+Dùng khi nào: Test app trước khi release
+
+================================================================================
+8. 07_IMPLEMENTATION_CHECKLIST.md
+================================================================================
+- 14 phases từ setup đến deployment
+- Chi tiết mỗi phase
+- Checkbox để tick khi hoàn thành
+- Test instructions cho mỗi phase
+
+Thời gian: ongoing (track progress)
+Lúc nào đọc: Khi bắt đầu từng phase
+Dùng khi nào: Để theo dõi tiến độ
+
+================================================================================
+9. 08_COPY_PASTE_CODE_EXAMPLES.md
+================================================================================
+- 22 code blocks sẵn sàng copy
+- Copy-paste trực tiếp vào MIT App Inventor
+- Blocks từ setup cho đến testing
+- Testing guide
+
+Thời gian: reference (khi viết code)
+Lúc nào đọc: Khi viết code
+Dùng khi nào: Copy code blocks, debug
+
+================================================================================
+10. FILES_GUIDE.txt (TỆP NÀY)
+================================================================================
+- Giải thích mục đích từng tệp
+- Khi nào đọc từng tệp
+- Cách sử dụng
+
+================================================================================
+                         WORKFLOW RECOMMENDED
+================================================================================
+
+NGÀY 1 (2 giờ):
+1. Đọc START_HERE.md (10 phút)
+2. Đọc 01_SETUP_PROJECT.md (20 phút)
+3. Làm setup project (45 phút)
+4. Check OFF Phase 1 & 2 trong 07_IMPLEMENTATION_CHECKLIST.md
+
+NGÀY 2-3 (3 giờ):
+1. Đọc 02_UI_DESIGN_DETAILED.md (30 phút)
+2. Design UI theo guide (90 phút)
+3. Check OFF Phase 2 & 3 trong 07_IMPLEMENTATION_CHECKLIST.md
+
+NGÀY 4-5 (2-3 giờ):
+1. Đọc 03_GEMINI_API_LOGIC.md (45 phút)
+2. Copy blocks từ 08_COPY_PASTE_CODE_EXAMPLES.md
+3. Viết/modify logic (60+ phút)
+4. Check OFF Phase 4-10 trong 07_IMPLEMENTATION_CHECKLIST.md
+
+NGÀY 6 (1-2 giờ):
+1. Dùng 06_TEST_PLAN.md
+2. Test tất cả features
+3. Fix bugs
+4. Check OFF Phase 11-13 trong 07_IMPLEMENTATION_CHECKLIST.md
+
+NGÀY 7 (30 phút):
+1. Build APK
+2. Deploy/Share
+3. Check OFF Phase 14 trong 07_IMPLEMENTATION_CHECKLIST.md
+
+TOTAL: ~4-5 ngày làm việc
+
+================================================================================
+                           QUICK REFERENCE
+================================================================================
+
+Khi gặp vấn đề, dùng tệp nào?
+
+❓ Không biết bắt đầu từ đâu?
+→ START_HERE.md
+
+❓ Cài đặt app không được?
+→ 01_SETUP_PROJECT.md
+
+❓ Không biết component nào cần có?
+→ 02_UI_DESIGN_DETAILED.md
+
+❓ Không hiểu logic như thế nào?
+→ 03_GEMINI_API_LOGIC.md
+
+❓ Cần giải pháp nhanh?
+→ 04_QUICK_START_GUIDE.md
+
+❓ Muốn xem toàn bộ code?
+→ 05_COMPLETE_BLOCKS_REFERENCE.md
+
+❓ Cần test app?
+→ 06_TEST_PLAN.md
+
+❓ Muốn check tiến độ?
+→ 07_IMPLEMENTATION_CHECKLIST.md
+
+❓ Muốn copy code blocks?
+→ 08_COPY_PASTE_CODE_EXAMPLES.md
+
+❓ Không biết tệp nào dùng?
+→ FILES_GUIDE.txt (đây, nó)
+
+================================================================================
+                         IMPORTANT NOTES
+================================================================================
+
+1. ĐỌC THEO THỨ TỰ
+   - Đừng nhảy qua phần
+   - Mỗi tệp build trên tệp trước đó
+
+2. FOLLOW THE CHECKLIST
+   - Dùng 07_IMPLEMENTATION_CHECKLIST.md
+   - Tick mỗi khi hoàn thành phase
+   - Giúp bạn không quên phần nào
+
+3. KEEP API KEY SAFE
+   - Không share API Key
+   - Lưu trong TinyDB, không hardcode
+   - Nếu leak, vào https://aistudio.google.com/app/apikeys delete & create mới
+
+4. TEST FREQUENTLY
+   - Test sau mỗi phase
+   - Dùng StatusLabel để debug
+   - Đừng chờ đến cuối để test
+
+5. COPY-PASTE CAREFULLY
+   - Khi copy từ 08_COPY_PASTE_CODE_EXAMPLES.md
+   - Verify variable names match
+   - Verify component names match
+   - Test sau khi paste
+
+================================================================================
+                            FILE STRUCTURE
+================================================================================
+
+AppAIChat_Gemini/
+├── START_HERE.md .......................... ENTRY POINT
+├── 01_SETUP_PROJECT.md ................... Setup phase
+├── 02_UI_DESIGN_DETAILED.md .............. Design phase
+├── 03_GEMINI_API_LOGIC.md ................ Logic phase
+├── 04_QUICK_START_GUIDE.md ............... Quick reference
+├── 05_COMPLETE_BLOCKS_REFERENCE.md ....... Full code reference
+├── 06_TEST_PLAN.md ....................... Testing phase
+├── 07_IMPLEMENTATION_CHECKLIST.md ........ Progress tracking
+├── 08_COPY_PASTE_CODE_EXAMPLES.md ........ Copy-paste code
+├── FILES_GUIDE.txt ....................... Bạn đang đọc này
+└── README.md ............................. Project overview
+
+================================================================================
+                         GETTING STARTED NOW
+================================================================================
+
+RIGHT NOW:
+1. Open START_HERE.md
+2. Follow the "RECOMMENDED WORKFLOW"
+3. Open 01_SETUP_PROJECT.md
+4. Start setup!
+
+DO NOT:
+✗ Jump to code blocks without setup
+✗ Skip reading guides
+✗ Copy code without understanding
+✗ Forget to test
+
+DO:
+✓ Follow order
+✓ Read guides completely
+✓ Test frequently
+✓ Keep track of progress
+
+================================================================================
+                           GOOD LUCK! 🚀
+================================================================================
+
+You have everything you need to build an amazing AI Chatbot App!
+
+Just follow the guides, take your time, and don't rush.
+
+If stuck, refer back to the appropriate guide file.
+
+Questions? Check the FAQ sections in each file!
+
+Let's build something awesome! 💪
+
+================================================================================
